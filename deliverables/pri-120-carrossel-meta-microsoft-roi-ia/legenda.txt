@@ -1,0 +1,41 @@
+[LEGENDA]
+IA sem ROI virou custo narrativo.
+
+Meta e Microsoft divulgaram resultados em 29/07/2026 e deixaram uma lição útil para qualquer empresa que está investindo em IA.
+
+O problema não é gastar.
+
+O problema é provar onde o gasto volta.
+
+A Meta reportou receita de US$ 60,8 bi, custos e despesas crescendo 55%, lucro líquido caindo 14% e capex trimestral de US$ 31,08 bi.
+
+A Microsoft reportou receita de US$ 90 bi, Azure acima de US$ 100 bi no ano fiscal, Microsoft 365 Copilot acima de 30 milhões de assentos pagos e capex trimestral de US$ 41 bi.
+
+O ponto não é comentar ação.
+
+O ponto é gestão.
+
+IA só vira investimento defensável quando aparece ligada a:
+- receita;
+- adoção;
+- produtividade;
+- margem;
+- redução de custo;
+- velocidade comercial;
+- atendimento com métrica.
+
+O sistema mínimo é simples:
+- caso de uso claro;
+- dono do workflow;
+- baseline antes da implantação;
+- indicador de sucesso;
+- revisão humana;
+- dashboard simples;
+- escala só depois da evidência.
+
+Qual indicador de IA ainda falta medir na sua empresa?
+
+Siga @oeduardo.1 para mais análises de IA aplicada a crescimento.
+
+[HASHTAGS]
+#ia #inteligenciaartificial #roi #copilot #meta #microsoft #automacao #growth #negocios #eduardorolim
